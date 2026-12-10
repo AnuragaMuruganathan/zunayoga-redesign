@@ -1,0 +1,53 @@
+{
+  "site": "zunayoga",
+  "url": "https://zunayoga.com",
+  "industry": "yoga-school",
+  "style": {
+    "primary": "#30 Duotone",
+    "supporting": [
+      "#60 Typography-First"
+    ],
+    "layout": [
+      "#61 Magazine Grid"
+    ],
+    "interaction": [
+      "#59 Kinetic Typography",
+      "#71 Micro-interaction-Driven"
+    ]
+  },
+  "fonts": [
+    "SharpSans"
+  ],
+  "palette": [
+    "#4A5037",
+    "#EDBE37"
+  ],
+  "hero": "magazine-cover hero: practice photo full colour on the right two-thirds, ink column left with thin logo-font headline revealed line by line and the gold sunburst mark drawing in",
+  "sections": [
+    "magazine-cover hero",
+    "soul science spread with sanskrit definition columns",
+    "olive duotone values band with giant hover words",
+    "method index list + crossfading photo",
+    "teaching spread with three photo columns",
+    "programs magazine grid with RYS badges",
+    "why-zuna expanding duotone panels",
+    "founder + team portraits with video lightbox",
+    "bali duotone rice-terrace spread",
+    "review rail",
+    "calendar date board",
+    "compact ink footer"
+  ],
+  "motifs": [
+    "gold sunburst rays from the Zuna logo mark, drawn as SVG strokes"
+  ],
+  "components": [
+    "SunburstMark",
+    "MethodIndex",
+    "ExpandingPanels",
+    "VideoLightbox",
+    "ReviewRail",
+    "DateBoard"
+  ],
+  "header": "sticky solid ink bar, logo left, menu right",
+  "footer": "compact ink footer with logo, menu, socials and RYS badges"
+}

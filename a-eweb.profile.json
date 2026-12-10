@@ -1,0 +1,35 @@
+{
+  "site": "zunayoga",
+  "originalUrl": "https://zunayoga.com/",
+  "originalDomain": "zunayoga.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "SharpSans", "allowed": ["SharpSans"], "maxFamilies": 1 },
+  "colours": { "brand": ["#4a5037", "#edbe37"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#30 Duotone",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#61 Magazine Grid"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "User: gaps between blocks must not exceed 5px (tile gap is 4px).",
+    "User: no play/pause buttons, no numbers on slideshows or moving images.",
+    "User: images.unoptimized true; images pre-sized by scripts/optimize-images.mjs.",
+    "Project lives on C: because D: was full at build time."
+  ]
+}
