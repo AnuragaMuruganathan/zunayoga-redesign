@@ -46,3 +46,6 @@ next-env.d.ts
 # audit report and logs (kept locally)
 /audit
 *.log
+
+.vercel
+.env*
